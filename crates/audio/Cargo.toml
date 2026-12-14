@@ -1,0 +1,12 @@
+[package]
+name = "voice-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cpal = "0.15"
+rtrb = "0.3"
+tokio.workspace = true
+tracing.workspace = true
+voice-core.workspace = true

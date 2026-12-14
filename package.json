@@ -1,0 +1,15 @@
+{
+  "name": "voice-input-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:ui": "pnpm --filter @voice-input/desktop dev",
+    "build:ui": "pnpm --filter @voice-input/desktop build",
+    "typecheck": "pnpm --filter @voice-input/desktop typecheck",
+    "dev:desktop": "PATH=\"$HOME/.cargo/bin:$PATH\" pnpm --filter @voice-input/desktop tauri dev",
+    "tauri:dev": "PATH=\"$HOME/.cargo/bin:$PATH\" pnpm --filter @voice-input/desktop tauri dev",
+    "build:desktop": "PATH=\"$HOME/.cargo/bin:$PATH\" pnpm --filter @voice-input/desktop tauri build",
+    "rust:check": "PATH=\"$HOME/.cargo/bin:$PATH\" cargo check --workspace --exclude voice-desktop",
+    "rust:test": "PATH=\"$HOME/.cargo/bin:$PATH\" cargo test --workspace --exclude voice-desktop"
+  }
+}
